@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q2 Seatwork 2</title>
+
+    <!--CSS-->
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+    crossorigin="anonymous">
+
+     <!--JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+    crossorigin="anonymous"></script>
+
+</head>
+<body background="">
+    <!--NAVIGATION BAR-->
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="ob logo copy.png" alt="Avatar Logo" style="width:90px; height:90px" class="rounded-pill"> 
+            </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+        <menu class="collapse navbar-collapse" id="collapsibleNavbar">
+            <ul class="navbar-nav me-auto">
+                 <li class="nav-item">
+                    <a class="nav-link" href="#">Contact Us</a>
+                </li>
+            </ul>
+
+            <form class="d-flex p-3">
+        <input class="form-control me-2" type="text" placeholder="Search">
+        <button class="btn btn-primary" type="button">Search</button>
+      </form>
+        </menu>
+
+        </div>
+    </nav>
+
+
+        <div class="row">
+        <!--CONTACT-->
+            <div class="col-5 p-3 m-5 bg-light rounded">
+                <form action="" method="post">
+                    <h2><b>Contact Us</b></h2>
+                    
+                    <div class="form-group">
+                        <label for="form-name" class="form-label">Full Name</label> 
+                        <input type="text" name="username" id="form-name" class="form-control" placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-email" class="form-label">Email Address</label> 
+                        <input type="email" name="emailaddress" id="form-email" class="form-control" placeholder="Enter your email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-email" class="form-label">Subject</label> 
+                        <input type="email" name="emailaddress" id="form-email" class="form-control" placeholder="Enter subject">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="form-story" class="form-label">Message</label> 
+                        <textarea name="story" maxlength="600" id="form-story" placeholder="Your message here..."  class="form-control"></textarea>
+
+                        <button type="button" value="ENTER" class="btn btn-primary mt-3 form-control">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        <!--SCHOOL HOURS-->
+            <div class="col-5 p-3 m-5 bg-light"><h2><b>School Hours</b></h2>           
+                <table class="table table-striped">
+                    <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Office Hours</th>
+                        <th>Department</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td>Monday</td>
+                        <td>8:00 AM - 4:00 PM</td>
+                        <td>Registrar's Office</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>8:00 AM - 4:00 PM</td>
+                        <td>Accounting Office</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td>8:00 AM - 4:00 PM</td>
+                        <td>Guidance Office</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td>8:00 AM - 4:00 PM</td>
+                        <td>Principal's Office</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td>8:00 AM - 3:00 PM</td>
+                        <td>Admin Office</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+<!--FOOTER-->
+<nav class="navbar navbar-expand-sm bg-dark navbar-dark fixed-bottom">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">&copy; 2026 O.B. Montessori Center. All rights reserved.</a>
+  </div>
+</nav>
+</body>
+</html>
